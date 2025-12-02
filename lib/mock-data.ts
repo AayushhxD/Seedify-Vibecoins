@@ -1,0 +1,88 @@
+import type { Project, Tile } from "./types"
+
+export const mockProjects: Project[] = [
+  {
+    id: "1",
+    title: "DeFi Portfolio Dashboard",
+    description:
+      "A comprehensive dashboard for tracking DeFi positions across multiple chains. Seeking UI components, smart contract integrations, and data visualization modules.",
+    creatorId: "user1",
+    creatorAddress: "0x1234...5678",
+    status: "active",
+    totalReward: 5000,
+    currency: "VIBE",
+    deadline: new Date("2025-01-15"),
+    createdAt: new Date("2024-12-01"),
+    tiles: [],
+    votes: 342,
+    contributors: 12,
+  },
+  {
+    id: "2",
+    title: "NFT Generative Art Collection",
+    description:
+      "Creating a 10K generative art collection with community-designed traits. Looking for artists, trait designers, and smart contract developers.",
+    creatorId: "user2",
+    creatorAddress: "0xabcd...efgh",
+    status: "voting",
+    totalReward: 10000,
+    currency: "VIBE",
+    deadline: new Date("2025-01-20"),
+    createdAt: new Date("2024-11-28"),
+    tiles: [],
+    votes: 1205,
+    contributors: 45,
+  },
+  {
+    id: "3",
+    title: "DAO Governance Framework",
+    description:
+      "Building a modular governance framework for DAOs. Need documentation writers, UI/UX designers, and Solidity developers.",
+    creatorId: "user3",
+    creatorAddress: "0x9876...4321",
+    status: "active",
+    totalReward: 8000,
+    currency: "VIBE",
+    deadline: new Date("2025-02-01"),
+    createdAt: new Date("2024-12-05"),
+    tiles: [],
+    votes: 567,
+    contributors: 23,
+  },
+]
+
+export const mockTiles: Tile[] = [
+  {
+    id: "t1",
+    projectId: "1",
+    title: "Portfolio Balance Card",
+    description: "A React component showing total portfolio balance with 24h change indicator",
+    type: "ui",
+    status: "open",
+    reward: 500,
+    deadline: new Date("2025-01-10"),
+    submissions: [],
+  },
+  {
+    id: "t2",
+    projectId: "1",
+    title: "Chain Selector Dropdown",
+    description: "Multi-chain selector with network icons and connection status",
+    type: "ui",
+    status: "submitted",
+    reward: 300,
+    deadline: new Date("2025-01-08"),
+    submissions: [],
+  },
+  {
+    id: "t3",
+    projectId: "1",
+    title: "Price Feed Integration",
+    description: "Smart contract module for fetching real-time token prices from oracles",
+    type: "contract",
+    status: "open",
+    reward: 800,
+    deadline: new Date("2025-01-12"),
+    submissions: [],
+  },
+]
